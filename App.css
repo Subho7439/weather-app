@@ -1,0 +1,40 @@
+body{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(200, 249, 249);
+}
+#hi{
+  height: 500px;
+  width:250px;
+  background-color: rgb(0, 247, 255);
+  border: solid black 1px;
+  box-shadow:   rgb(0, 247, 255) 0px 0px 100px;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  color: black;
+
+}
+#ki{
+  height: 40px;
+  width : 40px;
+}
+#siuu{
+  height: 37.5px;
+ 
+}
+#ji{
+  border-radius: 0px;
+}
+#pi{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
